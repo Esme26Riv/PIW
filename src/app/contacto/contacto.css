@@ -1,0 +1,124 @@
+/* src/app/contacto/contacto.css */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 40px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  justify-content: center;
+}
+
+.info {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 500px;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+h3{
+  color: #3498db;
+  font-size: 15px;
+}
+
+h2, p {
+  text-align: center;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+.contenedor {
+flex-direction: column;
+padding: 10px;
+}
+
+.info, form {
+width: 90%;
+}
+
+.info {
+margin-bottom: 20px;
+}
+}
+
+
+
+@media (max-width: 480px) {
+.contenedor {
+flex-direction: column;
+padding: 5px;
+justify-content: center;
+}
+
+.info, form {
+width: 70%;
+}
+
+.info {
+margin-bottom: 5px;
+}
+
+}
+
+@media (max-width: 480px) {
+.contenedor {
+flex-direction: column;
+padding: 5px;
+justify-content: center;
+}
+
+.info, form {
+width: 70%;
+}
+
+.info {
+margin-bottom: 5px;
+}
+
+}
+
+.redes {
+display: flex;
+gap: 15px;
+margin-top: 15px;
+justify-content: center;
+}
+
+
+
+.icono {
+width: 40px; /* Tamaño del icono */
+height: 40px;
+transition: transform 0.3s ease; /* Efecto suave */
+}
+
+.icono:hover {
+transform: scale(1.2); /* Se agrandan un poquito al pasar el mouse */
+}
+
+
+

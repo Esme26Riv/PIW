@@ -1,0 +1,42 @@
+<div class="contenedor">
+
+    <a href="/login">Ir al Login</a>
+    
+  <div class="info">
+  <form [formGroup]="contactoForm" (ngSubmit)="enviar()">
+    <h3>¿Tienes dudas? Escribenos, estamos para ayudarte</h3>
+    <input formControlName="nombre" placeholder="Nombre">
+    <div *ngIf="contactoForm.get('nombre')?.invalid && contactoForm.get('nombre')?.touched">Nombre inválido o requerido</div>
+    
+    <input formControlName="telefono" placeholder="Teléfono">
+    <input formControlName="correo" placeholder="Correo">
+    <div *ngIf="contactoForm.get('correo')?.invalid && contactoForm.get('correo')?.touched">
+        Correo inválido
+    </div>
+    <textarea formControlName="mensaje" placeholder="Mensaje"></textarea>
+    
+    <button type="submit" [disabled]="!contactoForm.valid">Enviar</button>
+  </form>
+  <h2>Contactanos</h2>
+    <p>📧 correo@ejemplo.com</p>
+    <p>📞 123-456-789</p>
+    <p>📍 Prof. Aguirre Laredo No. 6142 Valle del Sol No. 1851, Col. Salvarcar Col. Villa Alegre, 32510 Juárez, Chih.</p>
+  <div class="redes">
+    <a href="https://messenger.com/t/tu-usuario" target="_blank">
+        <img src="img/messennger.png" alt="Messenger" class="icono">
+    </a>
+    <a href="https://wa.me/tu-numero" target="_blank">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icono">
+    </a>
+    <a href="https://instagram.com/tu-usuario" target="_blank">
+        <img src="img/instagram.png" alt="Instagram" class="icono">
+    </a>
+    <a href="https://twitter.com/tu-usuario" target="_blank">
+        <img src="img/twitter.png" alt="Twitter" class="icono">
+    </a>
+    <a href="https://facebook.com/tu-usuario" target="_blank">
+        <img src="img/facebook.png" alt="Facebook" class="icono">
+    </a>
+    </div>
+    </div>
+</div>

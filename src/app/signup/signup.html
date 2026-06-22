@@ -1,0 +1,15 @@
+<div class="contenedor">
+  <div class="info">
+    <h2>Registro</h2>
+    <p>Crea una cuenta nueva</p>
+</div>
+  <form [formGroup]="signupForm" (ngSubmit)="enviar()">
+    <input formControlName="nombre" placeholder="Nombre completo">
+    <small *ngIf="signupForm.get('nombre')?.invalid && signupForm.get('nombre')?.touched">Solo letras</small>
+    <input formControlName="email" placeholder="Correo">
+    <input formControlName="telefono" placeholder="Teléfono (10 dígitos)">
+    <input type="password" formControlName="password" placeholder="Contraseña">
+    <button type="submit" [disabled]="!signupForm.valid">Registrarse</button>
+    <a routerLink="/">Volver</a>
+  </form>
+</div>

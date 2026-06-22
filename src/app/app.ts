@@ -1,12 +1,12 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router'; // Importamos el outlet para las rutas
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [RouterOutlet], 
+  template: '<router-outlet></router-outlet>' // Esto carga las rutas automáticamente
 })
 export class App {
-  protected readonly title = signal('mi-formulario-app');
+  title = 'mi-formulario-app';
 }
